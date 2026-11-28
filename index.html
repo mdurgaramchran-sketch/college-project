@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC College Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ABC College</h1>
+    <p>Student Management Portal</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('register')">Register</button>
+    <button onclick="showPage('login')">Login</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="container">
+    <h2>Welcome to ABC College</h2>
+    <p>Your Future Starts Here!</p>
+
+    <h3>Our Courses</h3>
+    <p>B.Tech CSE</p>
+    <p>B.Tech ECE</p>
+    <p>B.Tech EEE</p>
+
+    <button onclick="showPage('register')">
+        Student Registration
+    </button>
+</section>
+
+<!-- REGISTRATION -->
+<section id="register" class="container" hidden>
+    <h2>Student Registration</h2>
+
+    <form onsubmit="registerStudent(event)">
+        <input id="regname" placeholder="Student Name" required>
+        <input id="regroll" placeholder="Roll Number" required>
+        <input id="regemail" type="email" placeholder="Email ID" required>
+
+        <select id="regcourse" required>
+            <option value="">Select Course</option>
+            <option>B.Tech CSE</option>
+            <option>B.Tech ECE</option>
+            <option>B.Tech EEE</option>
+        </select>
+
+        <input id="regpass" type="password"
+               placeholder="Create Password" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p id="regmessage"></p>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="container" hidden>
+    <h2>Student Login</h2>
+
+    <form onsubmit="loginStudent(event)">
+        <input id="loginroll" placeholder="Roll Number" required>
+        <input id="loginpass" type="password"
+               placeholder="Password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p id="loginmessage"></p>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="container" hidden>
+    <h2>Student Dashboard</h2>
+    <h3 id="welcome"></h3>
+
+    <div class="card">
+        <h3>Student Profile</h3>
+        <p id="profile"></p>
+    </div>
+
+    <button onclick="showPage('attendance')">Attendance</button>
+    <button onclick="showPage('results')">Exam Results</button>
+
+    <div class="card">
+        <h3>Notifications</h3>
+        <p>Welcome to ABC College!</p>
+    </div>
+
+    <button onclick="logout()">Logout</button>
+</section>
+
+<!-- ATTENDANCE -->
+<section id="attendance" class="container" hidden>
+    <h2>Attendance Management</h2>
+
+    <input id="attName" placeholder="Student Name">
+    <input id="attRoll" placeholder="Roll Number">
+
+    <select id="attStatus">
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+    </select>
+
+    <button onclick="markAttendance()">Submit Attendance</button>
+
+    <div class="card">
+        <h3>Attendance Report</h3>
+        <p id="total">Total Classes: 0</p>
+        <p id="present">Present: 0</p>
+        <p id="absent">Absent: 0</p>
+        <p id="percentage">Attendance: 0%</p>
+    </div>
+
+    <div id="records"></div>
+    <button onclick="showPage('dashboard')">Back to Dashboard</button>
+</section>
+
+<!-- EXAM RESULTS -->
+<section id="results" class="container" hidden>
+    <h2>Student Exam Results</h2>
+
+    <input id="examName" placeholder="Student Name">
+    <input id="examRoll" placeholder="Roll Number">
+    <input id="marks" type="number"
+           placeholder="Enter Marks (0-100)" min="0" max="100">
+
+    <button onclick="showResult()">Check Result</button>
+
+    <div class="card">
+        <h3>Result Details</h3>
+        <p id="student"></p>
+        <p id="rollno"></p>
+        <p id="mark"></p>
+        <h3 id="grade"></h3>
+        <h3 id="resultStatus"></h3>
+    </div>
+
+    <button onclick="showPage('dashboard')">Back to Dashboard</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
