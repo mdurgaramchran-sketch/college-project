@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My College Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f0f4ff;
+            margin: 0;
+        }
+        header {
+            background: navy;
+            color: white;
+            padding: 25px;
+        }
+        .card {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        button {
+            background: navy;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ABC College</h1>
+    <p>Welcome to Our College</p>
+</header>
+
+<div class="card">
+    <h2>About Our College</h2>
+    <p>Welcome to our college website.</p>
+</div>
+
+<div class="card">
+    <h2>Our Courses</h2>
+    <p>B.Tech CSE</p>
+    <p>B.Tech ECE</p>
+    <p>B.Tech EEE</p>
+</div>
+
+<div class="card">
+    <h2>Contact Us</h2>
+    <p>Email: college@gmail.com</p>
+    <button onclick="alert('Welcome Student!')">
+        Click Here
+    </button>
+</div>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Student Login</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #eaf0ff;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 25px;
+}
+
+.login {
+    background: white;
+    margin: 40px 20px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid gray;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background: navy;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC College</h1>
+<p>Student Login Portal</p>
+</header>
+
+<div class="login">
+
+<h2>Student Login</h2>
+
+<input type="text"
+id="username"
+placeholder="Enter Student Name">
+
+<input type="password"
+id="password"
+placeholder="Enter Password">
+
+<br><br>
+
+<button onclick="login()">Login</button>
+
+<p id="message"></p>
+
+</div>
+
+<script>
+function login() {
+
+let name = document.getElementById("username").value;
+let pass = document.getElementById("password").value;
+
+if(name == "" || pass == "") {
+document.getElementById("message").innerHTML =
+"Please enter all details";
+}
+else {
+document.getElementById("message").innerHTML =
+"Welcome " + name + "!";
+}
+
+}
+</script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #eaf0ff;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    margin: 25px 15px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input, select {
+    width: 95%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background: navy;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC College</h1>
+<p>Student Registration Portal</p>
+</header>
+
+<div class="container">
+
+<h2>Student Registration</h2>
+
+<form onsubmit="register(event)">
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="text" placeholder="Roll Number" required>
+
+<input type="email" placeholder="Email ID" required>
+
+<input type="tel" placeholder="Phone Number"
+pattern="[0-9]{10}" required>
+
+<select required>
+<option value="">Select Course</option>
+<option>B.Tech CSE</option>
+<option>B.Tech ECE</option>
+<option>B.Tech EEE</option>
+</select>
+
+<input type="password" placeholder="Create Password" required>
+
+<button type="submit">Register</button>
+
+</form>
+
+<p id="message"></p>
+
+</div>
+
+<script>
+function register(event) {
+    event.preventDefault();
+
+    document.getElementById("message").innerHTML =
+    "Registration Successful!";
+}
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>ABC College Portal</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #eef2ff;
+    text-align: center;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background: #172554;
+    padding: 15px;
+}
+
+nav button {
+    background: white;
+    color: navy;
+    margin: 4px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.container {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.mainbtn {
+    background: navy;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+.card {
+    background: #e0e7ff;
+    padding: 15px;
+    margin: 12px;
+    border-radius: 10px;
+}
+
+#dashboard, #register {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC College</h1>
+<p>Student Management Portal</p>
+</header>
+
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('register')">Register</button>
+<button onclick="showPage('login')">Login</button>
+</nav>
+
+<!-- HOME PAGE -->
+<div id="home" class="container">
+
+<h2>Welcome to ABC College</h2>
+<p>Your Future Starts Here!</p>
+
+<h3>Our Courses</h3>
+<p>B.Tech CSE</p>
+<p>B.Tech ECE</p>
+<p>B.Tech EEE</p>
+
+<button class="mainbtn"
+onclick="showPage('register')">
+Student Registration
+</button>
+
+</div>
+
+<!-- REGISTRATION PAGE -->
+<div id="register" class="container">
+
+<h2>Student Registration</h2>
+
+<form onsubmit="registerStudent(event)">
+
+<input id="regname"
+placeholder="Student Name" required>
+
+<input id="regroll"
+placeholder="Roll Number" required>
+
+<input id="regemail"
+type="email" placeholder="Email ID" required>
+
+<input id="regcourse"
+placeholder="Course Name" required>
+
+<input id="regpass"
+type="password" placeholder="Create Password" required>
+
+<button class="mainbtn">Register</button>
+
+</form>
+
+<p id="regmessage"></p>
+
+</div>
+
+<!-- LOGIN PAGE -->
+<div id="login" class="container">
+
+<h2>Student Login</h2>
+
+<form onsubmit="loginStudent(event)">
+
+<input id="loginroll"
+placeholder="Roll Number" required>
+
+<input id="loginpass"
+type="password" placeholder="Password" required>
+
+<button class="mainbtn">Login</button>
+
+</form>
+
+<p id="loginmessage"></p>
+
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="container">
+
+<h2>Student Dashboard</h2>
+
+<h3 id="welcome"></h3>
+
+<div class="card">
+<h3>Student Profile</h3>
+<p id="profile"></p>
+</div>
+
+<div class="card">
+<h3>Course Details</h3>
+<p id="course"></p>
+</div>
+
+<div class="card">
+<h3>Attendance</h3>
+<p>Attendance details coming soon.</p>
+</div>
+
+<div class="card">
+<h3>Exam Results</h3>
+<p>Results coming soon.</p>
+</div>
+
+<div class="card">
+<h3>Notifications</h3>
+<p>Welcome to ABC College!</p>
+</div>
+
+<button class="mainbtn"
+onclick="logout()">Logout</button>
+
+</div>
+
+<script>
+
+let student = null;
+
+function showPage(page) {
+
+document.getElementById("home").style.display = "none";
+document.getElementById("register").style.display = "none";
+document.getElementById("login").style.display = "none";
+document.getElementById("dashboard").style.display = "none";
+
+document.getElementById(page).style.display = "block";
+
+}
+
+function registerStudent(event) {
+
+event.preventDefault();
+
+student = {
+name: document.getElementById("regname").value,
+roll: document.getElementById("regroll").value,
+email: document.getElementById("regemail").value,
+course: document.getElementById("regcourse").value,
+password: document.getElementById("regpass").value
+};
+
+document.getElementById("regmessage").innerHTML =
+"Registration Successful!";
+
+}
+
+function loginStudent(event) {
+
+event.preventDefault();
+
+let roll = document.getElementById("loginroll").value;
+let pass = document.getElementById("loginpass").value;
+
+if(student && roll === student.roll &&
+pass === student.password) {
+
+document.getElementById("welcome").innerHTML =
+"Welcome " + student.name;
+
+document.getElementById("profile").innerHTML =
+"Name: " + student.name +
+"<br>Roll Number: " + student.roll +
+"<br>Email: " + student.email;
+
+document.getElementById("course").innerHTML =
+student.course;
+
+showPage("dashboard");
+
+} else {
+
+document.getElementById("loginmessage").innerHTML =
+"Invalid details. Register first or check your login.";
+
+}
+
+}
+
+function logout() {
+showPage("home");
+}
+
+showPage("home");
+
+</script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Attendance Management</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #eaf0ff;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    margin: 25px 15px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input, select {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid gray;
+    border-radius: 6px;
+}
+
+button {
+    background: navy;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+}
+
+.card {
+    background: #e0e7ff;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC College</h1>
+<p>Attendance Management System</p>
+</header>
+
+<div class="container">
+
+<h2>Student Attendance</h2>
+
+<input id="name" placeholder="Student Name">
+
+<input id="roll" placeholder="Roll Number">
+
+<h3>Select Attendance</h3>
+
+<select id="status">
+<option value="Present">Present</option>
+<option value="Absent">Absent</option>
+</select>
+
+<br><br>
+
+<button onclick="markAttendance()">
+Submit Attendance
+</button>
+
+<div class="card">
+
+<h2>Attendance Report</h2>
+
+<p id="total">Total Classes: 0</p>
+
+<p id="present">Present: 0</p>
+
+<p id="absent">Absent: 0</p>
+
+<p id="percentage">Percentage: 0%</p>
+
+</div>
+
+<div id="records"></div>
+
+</div>
+
+<script>
+
+let total = 0;
+let present = 0;
+let absent = 0;
+
+function markAttendance() {
+
+let name = document.getElementById("name").value;
+let roll = document.getElementById("roll").value;
+let status = document.getElementById("status").value;
+
+if(name === "" || roll === "") {
+alert("Please enter student details");
+return;
+}
+
+total++;
+
+if(status === "Present") {
+present++;
+} else {
+absent++;
+}
+
+let percentage = (present / total) * 100;
+
+document.getElementById("total").innerHTML =
+"Total Classes: " + total;
+
+document.getElementById("present").innerHTML =
+"Present: " + present;
+
+document.getElementById("absent").innerHTML =
+"Absent: " + absent;
+
+document.getElementById("percentage").innerHTML =
+"Percentage: " + percentage.toFixed(2) + "%";
+
+document.getElementById("records").innerHTML +=
+"<p>" + name + " - " + roll + " - " + status + "</p>";
+
+document.getElementById("name").value = "";
+document.getElementById("roll").value = "";
+
+}
+
+</script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Exam Results</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #eaf0ff;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    margin: 25px 15px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background: navy;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+}
+
+.card {
+    background: #e0e7ff;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ABC College</h1>
+<p>Examination Results Portal</p>
+</header>
+
+<div class="container">
+
+<h2>Student Exam Results</h2>
+
+<input type="text" id="name"
+placeholder="Student Name">
+
+<input type="text" id="roll"
+placeholder="Roll Number">
+
+<input type="number" id="marks"
+placeholder="Enter Marks (0-100)"
+min="0" max="100">
+
+<br><br>
+
+<button onclick="showResult()">
+Check Result
+</button>
+
+<div class="card">
+<h3>Result Details</h3>
+
+<p id="student"></p>
+<p id="rollno"></p>
+<p id="mark"></p>
+<h3 id="grade"></h3>
+<h3 id="status"></h3>
+
+</div>
+
+</div>
+
+<script>
+
+function showResult() {
+
+let name = document.getElementById("name").value;
+let roll = document.getElementById("roll").value;
+let marks = document.getElementById("marks").value;
+
+if(name === "" || roll === "" || marks === "") {
+alert("Please enter all details");
+return;
+}
+
+marks = Number(marks);
+
+if(marks < 0 || marks > 100) {
+alert("Enter marks between 0 and 100");
+return;
+}
+
+document.getElementById("student").innerHTML =
+"Student Name: " + name;
+
+document.getElementById("rollno").innerHTML =
+"Roll Number: " + roll;
+
+document.getElementById("mark").innerHTML =
+"Marks: " + marks + "/100";
+
+if(marks >= 90) {
+grade = "A Grade";
+} else if(marks >= 75) {
+grade = "B Grade";
+} else if(marks >= 60) {
+grade = "C Grade";
+} else if(marks >= 35) {
+grade = "D Grade";
+} else {
+grade = "Fail";
+}
+
+document.getElementById("grade").innerHTML =
+"Grade: " + grade;
+
+document.getElementById("status").innerHTML =
+marks >= 35 ? "PASS" : "FAIL";
+
+}
+
+</script>
+
+</body>
+</html>
+
+
+
+let totalClasses = 0;
+let presentClasses = 0;
+let absentClasses = 0;
+
+function markAttendance() {
+
+let name = document.getElementById("attName").value;
+let roll = document.getElementById("attRoll").value;
+let status = document.getElementById("attStatus").value;
+
+if(name === "" || roll === "") {
+alert("Enter student details!");
+return;
+}
+
+totalClasses++;
+
+if(status === "Present") {
+presentClasses++;
+} else {
+absentClasses++;
+}
+
+let percentage =
+(presentClasses / totalClasses) * 100;
+
+document.getElementById("total").innerHTML =
+"Total Classes: " + totalClasses;
+
+document.getElementById("present").innerHTML =
+"Present: " + presentClasses;
+
+document.getElementById("absent").innerHTML =
+"Absent: " + absentClasses;
+
+document.getElementById("percentage").innerHTML =
+"Attendance: " + percentage.toFixed(2) + "%";
+
+document.getElementById("records").innerHTML +=
+"<p>" + name + " - " + roll + " - " + status + "</p>";
+
+}
